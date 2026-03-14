@@ -1,0 +1,34 @@
+{
+  "name": "examen",
+  "version": "1.0.0",
+  "description": "examen",
+  "main": "app.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EdSoftware-cpu/taller_vehiculos_API_REST.git"
+  },
+  "keywords": [
+    "node",
+    "dev",
+    "js"
+  ],
+  "author": "Esoftware",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EdSoftware-cpu/taller_vehiculos_API_REST/issues"
+  },
+  "homepage": "https://github.com/EdSoftware-cpu/taller_vehiculos_API_REST#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "env": "^0.0.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.19.1",
+    "nodemon": "^3.1.14"
+  }
+}
